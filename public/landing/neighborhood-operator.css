@@ -47,10 +47,10 @@ main { background: var(--paper); }
   letter-spacing: 0;
   color: #355547;
 }
-.operator-hero .hero-content .text-stoop {
+.operator-hero .hero-content .join-notify {
   margin-top: 20px;
   gap: 9px;
-  padding: 10px 21px 10px 12px;
+  padding: 12px 24px;
   min-height: 48px;
   font-size: 18px;
   font-weight: 400;
@@ -63,7 +63,7 @@ main { background: var(--paper); }
   .operator-hero .header { height: 72px; padding-block: 14px; }
   .operator-hero .hero-content { padding-top: 6px; }
   .operator-hero .hero-content > p:not(.hero-small) { margin-top: 18px; font-size: 17px; }
-  .operator-hero .hero-content .text-stoop { margin-top: 16px; min-height: 46px; font-size: 17px; }
+  .operator-hero .hero-content .join-notify { margin-top: 16px; min-height: 46px; font-size: 17px; }
   .operator-hero .hero-content .hero-small { margin-top: 8px; }
 }
 /* A short, wide window crops more sky, so the copy needs a little less height. */
@@ -86,7 +86,7 @@ main { background: var(--paper); }
   }
   .operator-hero .header { height: 74px; padding: 15px 20px; }
   .operator-hero .header nav { gap: 14px; }
-  .operator-hero .header .nav-join.text-stoop { padding: 8px 12px; gap: 7px; font-size: 13px; }
+  .operator-hero .header .nav-join.join-notify { padding: 8px 12px; gap: 7px; font-size: 13px; }
   .operator-hero .header .messages-icon { width: 22px; height: 22px; flex-basis: 22px; }
   .operator-hero .hero-content { padding: 20px 20px 0; }
   .operator-hero .hero-content h1 { width: min(88vw, 400px); }
@@ -98,14 +98,14 @@ main { background: var(--paper); }
     text-wrap: balance;
   }
   .operator-hero .hero-content > p:not(.hero-small) br { display: none; }
-  .operator-hero .hero-content .text-stoop { margin-top: 20px; min-height: 46px; font-size: 17px; }
+  .operator-hero .hero-content .join-notify { margin-top: 20px; min-height: 46px; font-size: 17px; }
   .operator-hero .hero-content .hero-small { font-size: 12px; }
 }
 @media (max-width: 359px) {
   .operator-hero .header { height: 70px; padding-inline: 16px; }
   .operator-hero .header nav { gap: 10px; }
-  .operator-hero .header .nav-join.text-stoop { padding-inline: 10px; }
+  .operator-hero .header .nav-join.join-notify { padding-inline: 10px; }
   .operator-hero .hero-content { padding: 16px 18px 0; }
   .operator-hero .hero-content > p:not(.hero-small) { font-size: 15px; margin-top: 18px; }
-  .operator-hero .hero-content .text-stoop { margin-top: 18px; }
+  .operator-hero .hero-content .join-notify { margin-top: 18px; }
 }

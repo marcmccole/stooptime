@@ -211,7 +211,7 @@ form.addEventListener('submit',async event=>{
     const response=await fetch('/api/text-signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({phone:phone.value,address:address.value})});
     const data=await response.json().catch(()=>({}));
     if(!response.ok){status.textContent=data.error||'That didn’t go through. Please try again in a minute.';return;}
-    status.textContent='Got it. We’ll text you when Stoop reaches your street.';
+    status.textContent='You’re on the list. We’ll text you when your neighborhood is added, with details on how to join.';
     form.reset();
   }catch{
     status.textContent='That didn’t go through. Check your connection and try again.';

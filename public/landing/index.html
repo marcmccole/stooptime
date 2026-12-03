@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffe8c6">
-  <meta name="description" content="One number for a little help, useful local knowledge, and a closer connection to the people nearby. Meet Stoop.">
+  <meta name="description" content="Stoop connects you with neighbors who can help, all by text. Sign up to hear when your neighborhood is added.">
   <title>Stoop — Text your neighbors.</title>
   <link rel="canonical" href="https://stooptime.com/">
   <meta property="og:title" content="Stoop — Text your neighbors.">
-  <meta property="og:description" content="One number for the whole neighborhood. Join the conversation around the corner.">
+  <meta property="og:description" content="Get help from neighbors, even if you haven’t met yet. Join the list to hear when Stoop comes to your neighborhood.">
   <meta property="og:url" content="https://stooptime.com">
   <meta property="og:site_name" content="Stoop">
   <meta property="og:type" content="website">
@@ -19,14 +19,13 @@
   <meta property="og:image:alt" content="Stoop — Text your neighbors.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Stoop — Text your neighbors.">
-  <meta name="twitter:description" content="One number for the whole neighborhood. Join the conversation around the corner.">
+  <meta name="twitter:description" content="Get help from neighbors, even if you haven’t met yet. Join the list to hear when Stoop comes to your neighborhood.">
   <meta name="twitter:image" content="https://stooptime.com/opengraph-image?v=2">
   <link rel="icon" href="/landing/assets/stoop-favicon-32.png" type="image/png" sizes="32x32">
   <link rel="preload" href="/landing/assets/dm-sans-400.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/landing/style.css">
   <link rel="stylesheet" href="/landing/clay.css">
   <link rel="stylesheet" href="/landing/neighborhood-operator.css">
-  <script src="/landing/site.js" defer></script>
   <script src="/landing/app.js" defer></script>
   <script src="/landing/clay.js" defer></script>
 </head>
@@ -36,13 +35,13 @@
     <section class="hero-shell operator-hero" aria-labelledby="hero-heading">
       <header class="header wrap">
         <a class="wordmark" href="#" aria-label="Stoop home">stoop</a>
-        <nav aria-label="Main navigation"><a href="/about">About</a><a class="nav-join text-stoop" href="sms:+14153597743&amp;body=hello" aria-label="Get started (opens Messages)"><svg class="messages-icon" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#34c759"/><path d="M20 7.5c-8 0-14 5-14 11.4 0 4 2.4 7.5 6.1 9.5-.1 2-1 4-2 5.4 3.6-.5 6.1-2.1 7.3-3.7.9.1 1.7.2 2.6.2 8 0 14-5 14-11.4S28 7.5 20 7.5Z" fill="white"/></svg>Get started</a></nav>
+        <nav aria-label="Main navigation"><a href="/about">About</a><a class="nav-join join-notify" href="#join">Get notified</a></nav>
       </header>
       <div class="hero-content">
         <h1 id="hero-heading"><span class="visually-hidden">Text your neighbors.</span><picture><source type="image/webp" srcset="/landing/assets/headline.webp"><img src="/landing/assets/headline.png" alt="" width="2048" height="788" fetchpriority="high"></picture></h1>
-        <p>One number for the whole neighborhood.<br> Join the conversation around the corner.</p>
-        <a class="button text-stoop" href="sms:+14153597743&amp;body=hello" aria-label="Text Stoop to join (opens Messages)"><svg class="messages-icon" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#34c759"/><path d="M20 7.5c-8 0-14 5-14 11.4 0 4 2.4 7.5 6.1 9.5-.1 2-1 4-2 5.4 3.6-.5 6.1-2.1 7.3-3.7.9.1 1.7.2 2.6.2 8 0 14-5 14-11.4S28 7.5 20 7.5Z" fill="white"/></svg>Text Stoop to join</a>
-        <p class="hero-small">Your neighborhood switchboard</p>
+        <p>Find the neighbors who can help. All by text.</p>
+        <a class="button join-notify" href="#join">Notify me when Stoop arrives</a>
+        <p class="hero-small">Rolling out one neighborhood at a time.</p>
       </div>
       <picture class="neighborhood-picture">
         <source media="(max-width: 1000px)" srcset="/landing/assets/clay-operator-mobile.webp" width="941" height="1672">
@@ -52,28 +51,27 @@
 
     <section id="how-stoop-works" class="clay-explainer" aria-labelledby="how-stoop-works-heading">
       <h2 id="how-stoop-works-heading" class="clay-heading">How it works</h2>
-      <p class="clay-intro">Stoop is your neighborhood switchboard.</p>
+      <p class="clay-intro">Once Stoop reaches your neighborhood, a little help is a text away.</p>
       <ol class="clay-steps">
         <li class="clay-step">
           <div class="clay-scene clay-scene-text">
             <picture><source type="image/webp" srcset="/landing/assets/clay-say-hello.webp"><img src="/landing/assets/clay-say-hello.png" alt="A neighbor texts on her phone beside Stoop, who wears an operator’s headset and holds an envelope." width="1448" height="1086" loading="lazy" decoding="async"></picture>
           </div>
-          <div class="clay-caption"><h3>Say hello.</h3><p>Text Stoop and tell it what street you’re on.</p></div>
+          <div class="clay-caption"><h3>Say hello.</h3><p>Stoop gets to know a little about your home, your family, and what you’re happy to share.</p></div>
         </li>
         <li class="clay-step">
           <div class="clay-scene clay-scene-switchboard">
             <picture><source type="image/webp" srcset="/landing/assets/clay-switchboard.webp"><img src="/landing/assets/clay-switchboard.png" alt="Stoop wears a headset and connects a cord on a small switchboard with house-shaped buttons." width="1448" height="1086" loading="lazy" decoding="async"></picture>
           </div>
-          <div class="clay-caption"><h3>Stay in the loop.</h3><p>Stoop shares the most relevant updates from your neighbors.</p></div>
+          <div class="clay-caption"><h3>Ask for a hand.</h3><p>Need a sitter, a plumber, or a ladder? Text Stoop. You don’t have to know who to ask.</p></div>
         </li>
         <li class="clay-step">
           <div class="clay-scene clay-scene-connect">
             <picture><source type="image/webp" srcset="/landing/assets/clay-join-in.webp"><img src="/landing/assets/clay-join-in.png" alt="Two neighbors greet each other as Stoop, wearing a headset, passes a message between them." width="1448" height="1086" loading="lazy" decoding="async"></picture>
           </div>
-          <div class="clay-caption"><h3>Join in if you’d like.</h3><p>Lend a hand when you can, and ask for help when you need it.</p></div>
+          <div class="clay-caption"><h3>Get connected.</h3><p>Stoop asks neighbors who may be able to help, then checks with both of you before an introduction.</p></div>
         </li>
       </ol>
-      <p class="clay-reassurance">Your replies go to Stoop. You’re not in a group chat.</p>
     </section>
 
     <section id="the-idea" class="asks-section" aria-labelledby="idea-heading">
@@ -155,19 +153,20 @@
 
     <section class="join-section" id="join" aria-labelledby="join-heading">
       <div class="wrap join-grid">
-        <div class="join-copy"><h2 id="join-heading">Get Stoop<br>on your street.</h2><p>We're starting one neighborhood at a time.<br>Leave your number and we’ll text you when your street is on.</p></div>
+        <div class="join-copy"><h2 id="join-heading">Get Stoop<br>on your street.</h2><p>We’re rolling out one neighborhood at a time. Leave your mobile number and address, and we’ll text you when your neighborhood is added.</p><p>Signing up puts you on the notification list. We’ll let you know how to join when Stoop is ready for your neighborhood.</p></div>
         <div class="join-form-container">
           
           <form id="join-form">
             <label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(415) 555-0123" required>
-            <label for="address">Street address</label><input id="address" name="address" type="text" autocomplete="street-address" placeholder="123 Upland Drive" required minlength="5">
-            <button class="button light-button" type="submit">Tell me when my street is on <span aria-hidden="true">↗</span></button>
-            <p class="form-note">We’ll only text you about Stoop. <a href="/privacy" style="text-decoration:underline;text-underline-offset:3px">Privacy</a></p>
+            <label for="address">Street address and city</label><input id="address" name="address" type="text" autocomplete="street-address" placeholder="123 Upland Drive, San Francisco" aria-describedby="address-note" required minlength="5" maxlength="200">
+            <p class="field-note" id="address-note">This helps us identify your neighborhood. Your address won’t be shown to other people on the list.</p>
+            <button class="button light-button" type="submit">Notify me when Stoop arrives</button>
+            <p class="form-note">By signing up, you agree to receive a text when Stoop is available in your neighborhood. <a href="/privacy" style="text-decoration:underline;text-underline-offset:3px">Privacy</a></p>
             <p class="form-status" id="form-status" role="status"></p>
           </form>
         </div>
       </div>
-      <footer class="footer wrap"><a href="#" class="wordmark" aria-label="Back to top">stoop</a><nav class="footer-links" aria-label="Footer"><a href="/about">About</a><a href="#how-stoop-works">How it works <span aria-hidden="true">↗</span></a></nav><span class="concept-note">© 2026 Stoop Inc.</span></footer>
+      <footer class="footer wrap"><a href="#" class="wordmark" aria-label="Back to top">stoop</a><nav class="footer-links" aria-label="Footer"><a href="/about">About</a><a href="#how-stoop-works">How it works</a><a href="/privacy">Privacy</a></nav><span class="concept-note">© 2026 Stoop Inc.</span></footer>
     </section>
   </main>
 </body>
