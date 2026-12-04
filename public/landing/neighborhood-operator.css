@@ -59,6 +59,30 @@ main { background: var(--paper); }
 .operator-hero .hero-content .messages-icon { width: 26px; height: 26px; flex-basis: 26px; }
 .operator-hero .hero-content .hero-small { margin-top: 10px; font-size: 13px; line-height: 1.5; color: #526956; }
 
+.hero-scroll-cue {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.hero-scroll-cue:hover { color: var(--green); }
+.hero-scroll-arrow { animation: hero-scroll-bounce 1.8s ease-in-out infinite; }
+@keyframes hero-scroll-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+
 @media (min-width: 1001px) and (max-height: 800px) {
   .operator-hero .header { height: 72px; padding-block: 14px; }
   .operator-hero .hero-content { padding-top: 6px; }
@@ -76,7 +100,8 @@ main { background: var(--paper); }
   .operator-hero { height: auto; min-height: 0; padding-bottom: clamp(270px, 78vw, 535px); }
   .operator-hero .hero-content { padding-top: 20px; }
   .operator-hero .hero-content h1 { width: min(78vw, 500px); }
-  .operator-hero .neighborhood-art { height: auto; object-fit: initial; }
+  /* Leave a clear space below the portrait scene for the scroll cue. */
+  .operator-hero .neighborhood-art { bottom: 72px; height: auto; object-fit: initial; }
 }
 @media (max-width: 680px) {
   .operator-hero { min-height: 100svh; }
